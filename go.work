@@ -1,0 +1,12 @@
+go 1.26.4
+
+use (
+	./etcd
+	./etcd/api
+	./etcd/client/pkg
+	./etcd/client/v3
+	./etcd/pkg
+	./etcd/server
+	./raft
+	./raftexample
+)
