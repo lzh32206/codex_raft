@@ -1,2 +1,4 @@
-﻿etcd/.git/
+etcd/.git/
 raft/.git/
+etcd/.git.disabled/
+raft/.git.disabled/
